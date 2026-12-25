@@ -1,7 +1,7 @@
 {
   "id": "open-in-sumi",
   "name": "Open in Sumi",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minAppVersion": "1.0.0",
   "description": "Open the active note or today's journal in Sumi (native Mac/iOS Markdown outliner) via sumi:// links.",
   "author": "Berzan Mikaili",
